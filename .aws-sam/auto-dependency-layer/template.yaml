@@ -12,6 +12,7 @@ Resources:
   HelloWorldFunction:
     Type: AWS::Serverless::Function
     Properties:
+      FunctionName: HelloWorldPython
       CodeUri: HelloWorldFunction
       Handler: app.lambda_handler
       Role:

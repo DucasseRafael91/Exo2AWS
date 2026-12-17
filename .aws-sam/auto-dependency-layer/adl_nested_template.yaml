@@ -16,7 +16,7 @@ Resources:
       - python3.12
       ContentUri: C:\Users\DucasseR\PycharmProjects\HelloLambda\.aws-sam\auto-dependency-layer\HelloWorldFunction19d43fc4DepLayer
       Description: Auto created layer for dependencies of function HelloWorldFunction
-      LayerName: HelloLambda2b2b4b98-HelloWorldFunction19d43fc4-DepLayer
+      LayerName: hello-lambda35ac9928-HelloWorldFunction19d43fc4-DepLayer
       RetentionPolicy: Delete
     Type: AWS::Serverless::LayerVersion
 Transform: AWS::Serverless-2016-10-31
