@@ -5,6 +5,7 @@ version = 0.1
 [default.global.parameters]
 stack_name = "HelloLambda"
 tags = "Fms:BU=\"ACADEMY\" Fms:Project=\"CDA_P2_JUIL26\" Fms:Env=\"SANDBOX\""
+region = "eu-west-3"
 
 [default.build.parameters]
 cached = true
@@ -17,6 +18,9 @@ lint = true
 capabilities = "CAPABILITY_IAM"
 confirm_changeset = true
 resolve_s3 = true
+s3_prefix = "HelloLambda"
+region = "eu-west-3"
+image_repositories = []
 
 
 [default.package.parameters]
